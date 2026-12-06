@@ -304,8 +304,7 @@ def reports():
     stock=rows("SELECT * FROM medicines ORDER BY name")
     expired=rows("SELECT * FROM medicines WHERE expiry_date<>'' AND expiry_date<? ORDER BY expiry_date",(today,))
     return render_template("reports.html", sales_total=sales_total, purchase_total=purchase_total, stock=stock, expired=expired)
+init_db()
 
 if __name__ == "__main__":
-    init_db()
     app.run(host="0.0.0.0", port=5000, debug=False)
-    
