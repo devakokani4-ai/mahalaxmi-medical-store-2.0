@@ -14,6 +14,46 @@
 <a href="{{ url_for('expenses') }}" class="nav">💼 <span>Expenses</span></a>
 <a href="{{ url_for('payments') }}" class="nav">💳 <span>Payments</span></a>
 <a href="{{ url_for('reports') }}" class="nav">📊 <span>Reports</span></a>
+<!-- ACADEMIC PROJECT INFORMATION BOX -->
+<div class="project-info">
+
+    <div class="project-cap">🎓</div>
+
+    <h4>ACADEMIC PROJECT INFORMATION</h4>
+
+    <div class="gold-line"></div>
+
+    <div class="info-heading">PROJECT NAME:</div>
+    <p class="project-title">
+        MAHALAXMI MEDICAL STORE
+        MANAGEMENT SYSTEM
+    </p>
+
+    <div class="gold-line"></div>
+
+    <div class="info-heading">DEVELOPED BY</div>
+
+    <div class="developers">
+        <span class="deva">Deva Kokani</span>
+        <span class="gold-and">&amp;</span>
+        <span class="vivek">Vivek Kokani</span>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <div class="info-heading">COURSE:</div>
+    <p>Bachelor of Computer Applications (BCA)</p>
+
+    <div class="gold-line"></div>
+
+    <div class="info-heading">SUBMITTED TO</div>
+    <p class="submitted-text">
+        SMKD EDUCATION SOCIETY,<br>
+        MKD. ART’S, COMMERCE, SCIENCE AND
+        FASHION DESIGNING COLLEGE, NANDURBAR
+    </p>
+
+</div>
 <div class="sidebar-bottom"><a class="logout" href="{{ url_for('logout') }}">↪ Logout</a></div></aside>
 <main class="main"><header class="topbar"><div><span class="eyebrow">PHARMACY MANAGEMENT SYSTEM</span><h2>{{ title or "Dashboard" }}</h2></div><div class="profile"><span class="avatar">A</span><span><b>{{ session.get('user','Admin') }}</b><small>Administrator</small></span></div></header>
 {% with messages=get_flashed_messages(with_categories=true) %}{% if messages %}{% for category,message in messages %}<div class="alert {{ category }}">{{ message }}</div>{% endfor %}{% endif %}{% endwith %}
